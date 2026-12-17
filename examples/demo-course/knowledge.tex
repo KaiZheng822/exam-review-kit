@@ -1,0 +1,119 @@
+% Knowledge booklet template. Copy to <course>/knowledge.tex and fill in.
+% Build:  python tools/build.py <course> --only knowledge
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,mathtools}
+\usepackage{siunitx}
+\usepackage{enumitem}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage[most]{tcolorbox}
+\usepackage[hidelinks]{hyperref}
+\usepackage{lmodern}
+\usepackage[T1]{fontenc}
+\setlength{\parskip}{0.5em}\setlength{\parindent}{0pt}
+\setlist{itemsep=0.2em}
+
+% ---- boxes ---------------------------------------------------------------
+\definecolor{keyblue}{HTML}{2F5D8A}
+\definecolor{trapred}{HTML}{9B1C1C}
+\newtcolorbox{keyresult}[1][]{colback=keyblue!6,colframe=keyblue,fonttitle=\bfseries,
+  title={#1},breakable,enhanced,sharp corners=south}
+\newtcolorbox{method}[1][Method]{colback=white,colframe=keyblue!60,fonttitle=\bfseries,
+  title={#1},breakable,enhanced}
+\newtcolorbox{trap}{colback=trapred!5,colframe=trapred!70,fonttitle=\bfseries,
+  title={Common traps},breakable,enhanced}
+\newtcolorbox{examinfo}{colback=black!3,colframe=black!40,fonttitle=\bfseries,
+  title={Exam format and rules},breakable}
+
+% ---- fill these in --------------------------------------------------------
+\newcommand{\coursecode}{DEMO101}
+\newcommand{\coursetitle}{Calculus I (demo course)}
+\newcommand{\examterm}{Demo final}
+
+\begin{document}
+\begin{center}
+  {\Huge\bfseries \coursecode{} Final Review}\\[0.4em]
+  {\Large Knowledge booklet}\\[0.2em]
+  {\large \coursetitle{} \textperiodcentered{} \examterm}
+\end{center}
+
+\begin{examinfo}
+\begin{itemize}
+  \item 2.5 hours, closed book.
+  \item Non-programmable calculator allowed; \textbf{no} formula sheet is given.
+  \item 6 written questions, 60 marks.
+\end{itemize}
+\end{examinfo}
+
+\tableofcontents
+\newpage
+
+% One section per exam topic, in the order the final tests them.
+\section{Derivatives and linear approximation}
+\textbf{What it is.} The derivative is the instantaneous rate of change; near a point a smooth function looks like its tangent line.
+
+\begin{keyresult}[Rules]
+\[ (uv)' = u'v + uv', \qquad \Big(\frac{u}{v}\Big)' = \frac{u'v - uv'}{v^2}, \qquad \frac{d}{dx} f(g(x)) = f'(g(x))\,g'(x) \]
+\end{keyresult}
+
+\begin{keyresult}[Linear approximation at $x=a$]
+\[ L(x) = f(a) + f'(a)(x - a) \]
+Overestimates where $f'' < 0$ (concave down), underestimates where $f'' > 0$.
+\end{keyresult}
+
+\begin{trap}
+\begin{itemize}
+  \item Dropping the inner derivative: $\frac{d}{dx} e^{2x} = 2e^{2x}$, not $e^{2x}$.
+\end{itemize}
+\end{trap}
+
+\section{Optimization}
+\begin{method}[Standard optimization question]
+\begin{enumerate}
+  \item Name the variables and draw the picture.
+  \item Write the constraint and use it to get a one-variable objective $f(x)$ with its domain.
+  \item Solve $f'(x) = 0$; check endpoints or use $f''$ to confirm min/max.
+  \item Answer the question asked (dimensions \emph{and} value, with units).
+\end{enumerate}
+\end{method}
+
+\section{Definite integrals}
+\begin{keyresult}[Fundamental Theorem of Calculus]
+\[ \int_a^b f(x)\,dx = F(b) - F(a), \qquad F' = f \]
+\end{keyresult}
+\begin{keyresult}[Integration by parts]
+\[ \int u\,dv = uv - \int v\,du \]
+\end{keyresult}
+\begin{trap}
+\begin{itemize}
+  \item After $u$-substitution in a definite integral, change the limits too.
+\end{itemize}
+\end{trap}
+
+\section{Area between curves}
+\begin{keyresult}[Area]
+\[ A = \int_a^b \big(\text{top}(x) - \text{bottom}(x)\big)\,dx \]
+\end{keyresult}
+Find intersections first; test one point to see which curve is on top.
+
+% ---- end matter ------------------------------------------------------------
+\section*{Topic frequency on past finals}
+\begin{tabular}{@{}lccc@{}}
+\toprule
+Topic & F2023 & F2024 & F2025 \\
+\midrule
+Derivatives & Q1 (6) & Q2 (8) & Q1 (6) \\
+Optimization & Q4 (10) & --- & Q3 (10) \\
+Definite integrals & Q2 (8) & Q3 (8) & Q4 (8) \\
+Area & Q5 (10) & Q5 (10) & --- \\
+\bottomrule
+\end{tabular}
+
+\section*{Exam-day checklist}
+\begin{itemize}
+  \item Read every question first; start with the one you are surest of.
+  \item Units and significant figures on every final answer.
+\end{itemize}
+\end{document}

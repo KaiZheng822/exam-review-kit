@@ -1,0 +1,4 @@
+pymupdf>=1.23
+pillow>=9
+sympy>=1.12
+matplotlib>=3.6

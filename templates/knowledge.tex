@@ -1,0 +1,94 @@
+% Knowledge booklet template. Copy to <course>/knowledge.tex and fill in.
+% Build:  python tools/build.py <course> --only knowledge
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,mathtools}
+\usepackage{siunitx}
+\usepackage{enumitem}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage[most]{tcolorbox}
+\usepackage[hidelinks]{hyperref}
+\usepackage{lmodern}
+\usepackage[T1]{fontenc}
+\setlength{\parskip}{0.5em}\setlength{\parindent}{0pt}
+\setlist{itemsep=0.2em}
+
+% ---- boxes ---------------------------------------------------------------
+\definecolor{keyblue}{HTML}{2F5D8A}
+\definecolor{trapred}{HTML}{9B1C1C}
+\newtcolorbox{keyresult}[1][]{colback=keyblue!6,colframe=keyblue,fonttitle=\bfseries,
+  title={#1},breakable,enhanced,sharp corners=south}
+\newtcolorbox{method}[1][Method]{colback=white,colframe=keyblue!60,fonttitle=\bfseries,
+  title={#1},breakable,enhanced}
+\newtcolorbox{trap}{colback=trapred!5,colframe=trapred!70,fonttitle=\bfseries,
+  title={Common traps},breakable,enhanced}
+\newtcolorbox{examinfo}{colback=black!3,colframe=black!40,fonttitle=\bfseries,
+  title={Exam format and rules},breakable}
+
+% ---- fill these in --------------------------------------------------------
+\newcommand{\coursecode}{COURSE101}
+\newcommand{\coursetitle}{Course title}
+\newcommand{\examterm}{Fall 2026 final}
+
+\begin{document}
+\begin{center}
+  {\Huge\bfseries \coursecode{} Final Review}\\[0.4em]
+  {\Large Knowledge booklet}\\[0.2em]
+  {\large \coursetitle{} \textperiodcentered{} \examterm}
+\end{center}
+
+\begin{examinfo}
+\begin{itemize}
+  \item Date, time, length:
+  \item Allowed aids (calculator model, formula sheet given or not):
+  \item Format (number of questions, marks, MC vs written):
+\end{itemize}
+\end{examinfo}
+
+\tableofcontents
+\newpage
+
+% One section per exam topic, in the order the final tests them.
+\section{Topic name}
+\textbf{What it is.} One or two sentences.
+
+\textbf{Definitions.}
+\begin{itemize}
+  \item \emph{Term}: definition, in the instructor's notation.
+\end{itemize}
+
+\begin{keyresult}[Main result]
+\[ \text{boxed formula here} \]
+\end{keyresult}
+
+\begin{method}[How to solve the standard question]
+\begin{enumerate}
+  \item Step one.
+  \item Step two.
+\end{enumerate}
+\end{method}
+
+\begin{trap}
+\begin{itemize}
+  \item The mistake students make, and how to spot it.
+\end{itemize}
+\end{trap}
+
+% ---- end matter ------------------------------------------------------------
+\section*{Topic frequency on past finals}
+\begin{tabular}{@{}lccc@{}}
+\toprule
+Topic & F2024 & W2025 & F2025 \\
+\midrule
+Topic name & Q1 (10) & Q3 (8) & --- \\
+\bottomrule
+\end{tabular}
+
+\section*{Exam-day checklist}
+\begin{itemize}
+  \item Read every question first; start with the one you are surest of.
+  \item Units and significant figures on every final answer.
+\end{itemize}
+\end{document}

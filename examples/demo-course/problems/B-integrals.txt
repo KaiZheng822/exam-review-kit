@@ -1,0 +1,43 @@
+### B | Definite integrals and area | Week 6 · §5.2–5.5, §6.1 | a 10-mark area question most years
+=== B1 | 1 | Textbook §5.3 | Knowledge §3
+Q:
+Evaluate $\displaystyle\int_0^1 (3x^2 + 2x)\,dx$.
+A:
+$2$
+S:
+**Antiderivative.** $x^3 + x^2$.
+**Evaluate.** $(1 + 1) - 0 = 2$.
+
+=== B2 | 2 | Assignment 4 Q3 | Knowledge §3
+Q:
+Evaluate $\displaystyle\int_0^{\pi/2} \sin x \cos x\,dx$.
+A:
+$\tfrac12$
+S:
+**Substitute** $u = \sin x$, $du = \cos x\,dx$; limits $0 \to 1$:
+$$\int_0^1 u\,du = \tfrac12.$$
+
+*Common mistake:* forgetting to change the limits after substituting.
+
+=== B3 | 3 | Final 2024 Q5 style | Knowledge §4
+Q:
+Find the area of the region between $y = x$ and $y = x^2$.
+
+![](fig/area.png){width=38%}
+A:
+$\tfrac16$
+S:
+**Intersections.** $x = x^2 \Rightarrow x = 0, 1$.
+**Which is on top?** At $x = \tfrac12$: $\tfrac12 > \tfrac14$, so $y = x$ is on top.
+**Integrate.**
+$$A = \int_0^1 (x - x^2)\,dx = \tfrac12 - \tfrac13 = \tfrac16.$$
+
+=== B4 | 4 | Original | Knowledge §3
+Q:
+Evaluate $\displaystyle\int_1^e x \ln x\,dx$.
+A:
+$\dfrac{e^2 + 1}{4}$
+S:
+**By parts.** $u = \ln x$, $dv = x\,dx \Rightarrow du = \tfrac{dx}{x}$, $v = \tfrac{x^2}{2}$:
+$$\int_1^e x\ln x\,dx = \Big[\tfrac{x^2}{2}\ln x\Big]_1^e - \int_1^e \tfrac{x}{2}\,dx = \tfrac{e^2}{2} - \tfrac{e^2 - 1}{4} = \frac{e^2 + 1}{4}.$$
+Check: $\approx 2.097$, and the integrand is between $0$ and $e$ on an interval of length $1.72$ ✓.

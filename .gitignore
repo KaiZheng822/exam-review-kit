@@ -1,0 +1,13 @@
+node_modules/
+__pycache__/
+*.pyc
+build/
+output/
+*.aux
+*.log
+*.fls
+*.fdb_latexmk
+*.out
+*.toc
+# your own courses stay private by default; remove this line to share one
+courses/

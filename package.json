@@ -1,0 +1,8 @@
+{
+  "name": "exam-review-kit",
+  "private": true,
+  "description": "Local KaTeX copy so booklets build offline. Run `npm install` once (optional).",
+  "dependencies": {
+    "katex": "^0.16.11"
+  }
+}

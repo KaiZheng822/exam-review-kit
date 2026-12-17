@@ -1,0 +1,17 @@
+### | Part A | |
+=== 1 | | | 4 marks
+Q:
+Find $\dfrac{dy}{dx}$ if $y = \ln(x^2 + 1)$.
+A:
+$\dfrac{2x}{x^2 + 1}$
+S:
+**Chain rule.** $\dfrac{d}{dx}\ln(g) = \dfrac{g'}{g}$ with $g = x^2 + 1$, $g' = 2x$.
+
+=== 2 | | | 6 marks
+Q:
+Evaluate $\displaystyle\int_0^2 x\sqrt{x^2 + 5}\,dx$.
+A:
+$\dfrac{27 - 5\sqrt5}{3}$
+S:
+**Substitute** $u = x^2 + 5$, $du = 2x\,dx$; limits $5 \to 9$:
+$$\tfrac12\int_5^9 u^{1/2}\,du = \tfrac13\Big[u^{3/2}\Big]_5^9 = \frac{27 - 5\sqrt5}{3}.$$
