@@ -64,6 +64,7 @@ workflows/
   practice-set.md         lighter: practice for a range of weeks / a midterm
 docs/problem-format.md    the plain-text problem format
 docs/scope.md             the strict scope rule: what may go in a booklet
+docs/worked-examples.md   every example shows the full process, step by step
 tools/
   build.py                problems/*.txt + exams/*.txt + knowledge.tex → PDFs
   contact_sheet.py        thumbnails of PDF pages, to eyeball the layout

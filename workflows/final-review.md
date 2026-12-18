@@ -31,6 +31,7 @@ If you are adding to an existing set, list what it already covers first and skip
 
 - One `\section` per exam topic, in the order the final tests them.
 - Each section: what the topic is; key definitions; main results in `keyresult` boxes; a step-by-step `method` box for each standard question type; the instructor's notation and conventions; a `trap` box of common mistakes.
+- Worked examples follow [docs/worked-examples.md](../docs/worked-examples.md): exact question, which method and why, every step, answer, one-line check. Define notation at first use. Keep the booklet compact in content, never by skipping steps: cut examples, not steps.
 - End with the topic-by-year frequency table and an exam-day checklist.
 - Single column and roomy: readable beats compact.
 - Real LaTeX only: `\frac`, `\vec`, `pmatrix`/`vmatrix`, `aligned`, `siunitx` for units. Figures via TikZ or matplotlib PNGs.
@@ -47,7 +48,7 @@ If you are adding to an existing set, list what it already covers first and skip
 
 ## 4. Write the problem files
 
-`courses/<CODE>/problems/<topic>.txt`, in the [problem format](../docs/problem-format.md). Solutions get bolded step names, a sanity check (✓), and a *common mistake* note where students actually slip.
+`courses/<CODE>/problems/<topic>.txt`, in the [problem format](../docs/problem-format.md). Solutions follow [docs/worked-examples.md](../docs/worked-examples.md): the first step says which result or method applies and how to recognise it, then every step with no jumps, each with a bolded step name, then the answer, a sanity check (✓), and a *common mistake* note where students actually slip. Answered past exams follow the same rule.
 
 ## 5. Verify every answer
 

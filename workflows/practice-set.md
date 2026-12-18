@@ -21,6 +21,7 @@ Same as steps 3–6 and 8 of [final-review.md](final-review.md):
 
 - up to 10 problems per topic, weighted by exam frequency, levels 1–4, sources tagged;
 - problem files in `problems/`, in the [problem format](../docs/problem-format.md);
+- full-process solutions per [docs/worked-examples.md](../docs/worked-examples.md): which method and why, every step, answer, one-line check;
 - every answer checked in `verify.py`;
 - figures from `make_figs.py`;
 - `python tools/build.py courses/<CODE> --only practice`, then look at a contact sheet.
