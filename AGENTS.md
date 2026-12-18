@@ -19,7 +19,7 @@ python tools/check_env.py                     # if anything is missing
 ## Ground rules
 
 1. **Sources first, writing second.** Inventory the course materials before you write a single problem. Booklets built from thin sources look polished and teach nothing.
-2. **Stay in scope.** Only the topics on the course schedule / exam information page. If a needed tool is out of scope, keep it only where assignments or past finals require it, with a short callout.
+2. **Stay in scope (strict).** The current term's course materials define scope: schedule, syllabus, Required pages and videos, tutorials, extras, assignments, review sessions and the formula sheet. Past exams and textbooks are never evidence that a topic is in scope, and anything this term marks removed, optional or "not tested" stays out. Before building, list every topic with its current-term source; a topic with no source is out. Borderline items (optional, or only on the formula sheet) are kept but labelled borderline. When unsure, ask the student before editing any existing file. Full rule: [docs/scope.md](docs/scope.md).
 3. **Verify every answer** with code (SymPy, NumPy, or a direct numeric check) before building. Fix the text wherever the check disagrees. Save the checks as `courses/<CODE>/verify.py` so they can be re-run.
 4. **Math is always real math.** `$...$` / `$$...$$` in problem files, LaTeX in `knowledge.tex`. Never ASCII math like `x^2/3` or `sqrt(x)`.
 5. **Use the instructor's notation** (from their slides and notes), not the textbook's, when they differ.
